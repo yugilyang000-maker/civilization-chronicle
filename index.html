@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>문명 연대기 v1.0</title>
+</head>
+
+<body>
+
+<h1>🌍 문명 연대기 v1.0</h1>
+
+<div class="topbar">
+
+<div id="year">
+서기 0년
+</div>
+
+<div class="controls">
+
+<button onclick="startSimulation()">
+▶ 시작
+</button>
+
+<button onclick="stopSimulation()">
+⏸ 정지
+</button>
+  <button onclick="zoomIn()">
+🔍 확대
+</button>
+<button onclick="saveGame()">
+💾 저장
+</button>
+<button onclick="setSpeed(1000)">
+🐢
+</button>
+
+<button onclick="setSpeed(300)">
+🚶
+</button>
+
+<button onclick="setSpeed(100)">
+🚀
+</button>
+<button onclick="loadGame()">
+📂 불러오기
+</button>
+<button onclick="zoomOut()">
+🔎 축소
+</button>
+
+<button onclick="nextYear()">
+⏭ 1년 진행
+</button>
+
+</div>
+
+</div>
+
+<div id="leaderboard">
+
+<h2>🏆 세계 최강국</h2>
+
+<div id="leaderInfo">
+아직 국가가 없습니다.
+</div>
+
+</div>
+
+<div id="mainLayout">
+
+<div id="mapSection">
+
+<h2>🗺 세계 지도</h2>
+
+<div id="map"></div>
+
+</div>
+
+<div id="countrySection">
+
+<h2>🌍 국가 현황</h2>
+
+<div id="countries"></div>
+
+</div>
+
+</div>
+
+<div id="logSection">
+
+<h2>📜 역사 기록</h2>
+
+<div id="log"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
